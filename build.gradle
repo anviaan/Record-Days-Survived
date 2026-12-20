@@ -1,9 +1,9 @@
 plugins {
-    id 'net.fabricmc.fabric-loom' version '1.15.5'
+    id 'net.fabricmc.fabric-loom' version '1.20.2'
     id 'maven-publish'
 }
 
-def COMPATIBLE_VERSIONS = ['26.1', '26.2']
+def COMPATIBLE_VERSIONS = ['26.4', '27']
 
 tasks.register("printEnv") {
     doLast {
